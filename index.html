@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Nothing There</title>
+<meta name="claude:search" content="Nothing There is a short pixel-art ghost game starring Shwimp the cat. You prowl a dollhouse-style house at night, stare at empty corners to reveal ghosts, knock mugs off counters and get the zoomies. In the morning the family watches the pet cam, which recorded none of the ghosts. A side-on 2D puzzle comedy for keyboard or touch.">
+<meta name="description" content="You know how cats stare at an empty corner? A short, silly ghost game starring Shwimp.">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
+<link rel="icon" href="src/assets/icon.png">
+<link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+<canvas id="game" aria-label="A house at night, cut open from the side"></canvas>
+<div id="hud" hidden><div id="goal" aria-live="polite"></div><div id="book"></div></div>
+<div id="tip" hidden></div>
+<div id="think" aria-live="polite"></div>
+<div id="say" hidden role="dialog" aria-live="polite"><b></b><p></p><i>▼</i></div>
+<div id="mutter" hidden></div>
+<div id="pad" hidden>
+  <div><button data-k="left" aria-label="Left">◀</button><button data-k="right" aria-label="Right">▶</button></div>
+  <div><button data-k="use" aria-label="Paw">Paw</button><button data-k="stare" aria-label="Stare">Stare</button><button data-k="jump" aria-label="Jump">Jump</button></div>
+</div>
+<div id="cam" hidden><header><span id="rec">● REC</span><span id="room"></span><span id="clock"></span></header><div id="film"></div><footer id="talk"></footer></div>
+<div id="fade"></div>
+<div id="title"><h1>Nothing There</h1><p>You know how cats stare at an empty corner?</p><button>Stare back</button></div>
+<div id="end" hidden></div>
+<button id="mute" aria-label="Sound">Sound on</button>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>

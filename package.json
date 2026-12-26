@@ -1,0 +1,15 @@
+{
+  "name": "nothing-there",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "You know how cats stare at an empty corner? A short, silly ghost game starring Shwimp.",
+  "scripts": {
+    "art": "python3 tools/art.py",
+    "build": "node tools/build.mjs",
+    "dev": "node tools/build.mjs --serve"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  }
+}
