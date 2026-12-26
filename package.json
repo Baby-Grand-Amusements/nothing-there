@@ -4,6 +4,15 @@
   "private": true,
   "type": "module",
   "description": "You know how cats stare at an empty corner? A short, silly ghost game starring Shwimp.",
+  "license": "MIT",
+  "homepage": "https://dills122.github.io/nothing-there/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dills122/nothing-there.git"
+  },
+  "engines": {
+    "node": ">=20.11"
+  },
   "scripts": {
     "art": "python3 tools/art.py",
     "build": "node tools/build.mjs",
