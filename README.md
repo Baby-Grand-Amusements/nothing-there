@@ -6,7 +6,7 @@
 
 <p align="center">You know how cats stare at an empty corner?<br>There's something in the corner.</p>
 
-<p align="center"><a href="https://dills122.github.io/nothing-there/"><b>Play it in your browser</b></a></p>
+<p align="center"><a href="https://baby-grand-amusements.github.io/nothing-there/"><b>Play it in your browser</b></a></p>
 
 A short, silly ghost game starring Shwimp. One house, three ghosts, one night. In the morning the family watches the pet cam, which recorded everything you did and none of the ghosts. It runs in any modern browser, on desktop or phone.
 
@@ -21,7 +21,7 @@ This is the first night of what might become a whole street.
 
 ## Play
 
-**[Play online](https://dills122.github.io/nothing-there/)**, nothing to install. There is no saving yet, so play the night in one go.
+**[Play online](https://baby-grand-amusements.github.io/nothing-there/)**, nothing to install. There is no saving yet, so play the night in one go.
 
 To run it yourself, you need [Node.js](https://nodejs.org) 20.11 or newer.
 
